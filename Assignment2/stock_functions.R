@@ -154,6 +154,5 @@ calculate_portfolio_statistics <- function(stock_list, ...) {
   table <- do.call(rbind, lapply(names(by_stock), function(s)
     cbind(Symbol = s, by_stock[[s]]$summary)))
   rownames(table) <- NULL
-  table
   list(by_stock = by_stock, table = table)
 }
